@@ -55,8 +55,9 @@ import Merchant from "Admin/Merchants/Merchant";
 import { element } from "prop-types";
 import { compact } from "lodash";
 import { components } from "react-select";
+import { createRequire } from 'module';
 
-
+const require = createRequire(import.meta.url);
 
 const authProtectedRoutes = [
   { path: "/dashboard", component: <Dashboard /> },
